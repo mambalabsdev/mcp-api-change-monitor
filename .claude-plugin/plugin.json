@@ -1,7 +1,7 @@
 {
   "name": "mamba-api-change-monitor",
   "displayName": "API Change Monitor",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for API Change Monitor. Watch the APIs you depend on and get only what changed since the last run: changelog entries tagged as deprecations or breaking changes, status incidents, OpenAPI diffs, and Sunset headers. Runs on Apify.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-api-change-monitor@1.0.2"
+        "@mambalabsdev/mcp-api-change-monitor@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
