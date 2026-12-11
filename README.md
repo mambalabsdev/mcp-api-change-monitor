@@ -19,7 +19,7 @@ An MCP server for the Mamba Labs [API Deprecation and Breaking Change Monitor](h
 
 ## What it does
 
-- **Changelogs**: new entries from the vendor's changelog feed or page, tagged `deprecation_notice` or `breaking_change` when the wording says so, with the first `sunset_date` named.
+- **Changelogs**: new entries from the vendor's changelog feed or page, tagged `deprecation_notice` or `breaking_change` when the wording says so, with the first `sunset_date` named, the `days_until_sunset` countdown, and a `sunset_urgency` band (`overdue`, `within_30_days`, `within_90_days`, `later`).
 - **Status**: new incidents and status changes from the vendor's status history feed.
 - **OpenAPI**: operations added, removed, or deprecated, and the API version, from a published OpenAPI JSON document.
 - **Headers**: `Sunset` and `Deprecation` response headers on API endpoints you list.
