@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs [API Deprecation and Breaking Change Monitor](https://apify.com/mambalabs/api-change-monitor) actor on Apify. Give it API vendors or URLs. Each run compares every source with the state saved by the last run and returns only what changed.
 
+![API Deprecation and Breaking Change Monitor output sample](docs/screenshots/api-change-monitor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
